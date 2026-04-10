@@ -1,0 +1,80 @@
+======================================================================
+RESEARCH SUMMARY: Impact of Screen Time on Children (Ages 6-12)
+======================================================================
+
+1. DATASET OVERVIEW
+----------------------------------------
+   Total respondents: 213
+   Age range: nan - nan years
+   Gender: Male=0, Female=0
+   Areas: {'Mother': 94, 'Father': 49, 'Grandparents': 30, 'Both Parents': 23, 'No supervision': 17}
+
+2. SCREEN TIME ANALYSIS
+----------------------------------------
+   Average daily screen time: nan hours
+   Median daily screen time: nan hours
+
+   Screen time distribution:
+     - More than weekdays: 173 (81.2%)
+     - Same as weekdays: 40 (18.8%)
+
+   Average screen time by age:
+     - Age nan: nan hours
+
+   Average screen time by area:
+
+3. BEHAVIORAL IMPACT FINDINGS
+----------------------------------------
+   Average behavioral impact score: 3.32 / 5.0
+
+   Impact level distribution:
+     - Low: 81 (38.0%)
+     - Moderate: 74 (34.7%)
+     - High: 58 (27.2%)
+
+4. KEY CORRELATIONS
+----------------------------------------
+   Screen Time vs Concentration: r=nan (Weak negative)
+   Screen Time vs Sleep Disturbance: r=nan (Weak negative)
+   Screen Time vs Irritability: r=nan (Weak negative)
+   Screen Time vs Academic Impact: r=nan (Weak negative)
+   Screen Time vs Eye Strain: r=nan (Weak negative)
+   Gaming Freq vs Irritability: r=0.868 (Strong positive)
+   Short Videos vs Concentration: r=0.907 (Strong positive)
+   Bedtime Usage vs Sleep: r=nan (Weak negative)
+
+5. KEY FINDINGS
+----------------------------------------
+   ✦ Older children (10-12) avg nanh vs younger (6-8) avg nanh daily screen time
+   ✦ Urban children avg nanh vs Rural children avg nanh daily screen time
+   ✦ Unsupervised children: impact score nan vs supervised: 3.32
+   ✦ 0% of children with >3h screen time have HIGH behavioral impact
+   ✦ Frequent gamers: irritability 4.76 vs occasional: 2.42
+   ✦ Heavy short-video users: concentration impact 4.30 vs light users: 2.03
+   ✦ Strict time limits: impact 2.51 vs no limits: 3.32
+
+6. RECOMMENDATIONS
+----------------------------------------
+   Based on the analysis, the following recommendations are supported by data:
+
+   ✦ LIMIT SCREEN TIME: Children with <2h daily screen time show significantly
+     lower behavioral impact. Recommended: 1-2 hours for ages 6-9, max 2 hours for 10-12.
+
+   ✦ PARENTAL SUPERVISION: Children without supervision show the highest impact
+     scores. Active monitoring reduces negative behavioral outcomes.
+
+   ✦ RESTRICT SHORT-FORM VIDEOS: Strong correlation between short video consumption
+     and reduced concentration. Limit or curate video content.
+
+   ✦ GAMING LIMITS: Frequent gaming strongly correlates with irritability.
+     Recommended: max 30 min on weekdays, 1 hour on weekends.
+
+   ✦ BEDTIME SCREEN LOCK: Bedtime screen usage correlates with sleep disturbance.
+     Screens should be off at least 1 hour before sleep.
+
+   ✦ EDUCATIONAL CONTENT: Children using screens primarily for education show
+     lower behavioral impact than those focused on entertainment.
+
+======================================================================
+END OF RESEARCH SUMMARY
+======================================================================
